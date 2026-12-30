@@ -1,15 +1,57 @@
-## Hi there 👋
+<img src="./manar-live.gif" width="100%" alt="Manar" />
 
-# 💫 About Me:
-Hi there! I'm Manar 🌷<br><br>🎓 Computer Engineering and Networks student passionate about Data Engineering and AI Engineering.<br><br>🚀 Currently working on a Data Engineering project and expanding my knowledge of data pipelines, cloud technologies, and scalable data systems.<br><br>💡 I enjoy solving problems, exploring new technologies, and turning raw data into meaningful insights and intelligent solutions.<br><br>🎯 I'm actively seeking internship opportunities in Data Engineering and AI Engineering to apply my skills, gain real-world experience, and grow as an engineer.<br><br>📚 Beyond technology, I'm an avid reader and passionate about drawing. I love combining creativity with analytical thinking.<br><br>🌱 Ambitious, curious, and persistent. I believe that every failed attempt is an opportunity to learn, improve, and try again.<br><br>✨ Always learning, always building, always growing.
+<h1 align="center">Hi, I'm Manar 🌷</h1>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/manar-ahmed-6b1b7b240/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-40185F?style=for-the-badge" /></a>
+  <a href="mailto:man577ar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-F69BC9?style=for-the-badge&logo=gmail&logoColor=40185F" /></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/manar-ahmed-6b1b7b240/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BL6lXE3QJSlGpEUCKXnHzsg%3D%3D) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:man577ar@gmail.com) 
+## 🌙 About Me
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Manar4101&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Manar4101&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Manar4101&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+I'm a **Computer Engineering and Networks** student curious about how raw data becomes something people can use. I’m especially interested in the pipelines that bring data together and the AI systems that build on it.
+
+- 🛠️ I’m working on a **data engineering project** and practicing **SQL and Python**.
+- ☁️ I’m exploring how to build data pipelines that keep working as the data grows.
+- 🎯 I’m looking for an **internship in Data Engineering or AI Engineering** where I can contribute to a team and learn from experienced engineers.
+- 📚 Away from my keyboard, I love reading and drawing. I bring the same persistence to coding that I bring to drawing. If a first attempt falls short, I try again.
+
+## 💻 Tech Stack
+
+**Languages & Databases**
+
+![Python](https://img.shields.io/badge/Python-F69BC9?style=for-the-badge&logo=python&logoColor=40185F)
+![MySQL](https://img.shields.io/badge/MySQL-40185F?style=for-the-badge&logo=mysql&logoColor=FFA9DD)
+![MongoDB](https://img.shields.io/badge/MongoDB-F69BC9?style=for-the-badge&logo=mongodb&logoColor=40185F)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-40185F?style=for-the-badge)
+
+**Data Engineering & Cloud**
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-40185F?style=for-the-badge&logo=apachespark&logoColor=FFA9DD)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-F69BC9?style=for-the-badge&logo=apacheairflow&logoColor=40185F)
+![Docker](https://img.shields.io/badge/Docker-40185F?style=for-the-badge&logo=docker&logoColor=FFA9DD)
+![AWS](https://img.shields.io/badge/AWS-F69BC9?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-40185F?style=for-the-badge)
+
+**Analysis & Visualization**
+
+![pandas](https://img.shields.io/badge/pandas-40185F?style=for-the-badge&logo=pandas&logoColor=FFA9DD)
+![NumPy](https://img.shields.io/badge/NumPy-F69BC9?style=for-the-badge&logo=numpy&logoColor=40185F)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-40185F?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power%20BI-F69BC9?style=for-the-badge)
+
+**Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-40185F?style=for-the-badge&logo=tensorflow&logoColor=FFA9DD)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F69BC9?style=for-the-badge&logo=scikitlearn&logoColor=40185F)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=Manar4101&show_icons=true&hide_border=true&bg_color=211331&title_color=FFA6D6&text_color=F3E8FF&icon_color=C4A1FF&ring_color=F69BC9" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Manar4101&hide_border=true&background=211331&ring=F69BC9&fire=FFA6D6&currStreakNum=F3E8FF&sideNums=F3E8FF&currStreakLabel=FFA6D6&sideLabels=C4A1FF&dates=E0C9F7&stroke=654180" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Manar4101&layout=compact&hide_border=true&bg_color=211331&title_color=FFA6D6&text_color=F3E8FF" />
+</p>
