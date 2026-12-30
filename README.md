@@ -13,8 +13,3 @@ Hi there! I'm Manar 🌷<br><br>🎓 Computer Engineering and Networks student p
 ![](https://github-readme-stats.shion.dev/api?username=Manar4101&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Manar4101&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Manar4101&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=Manar4101&icon=9&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
