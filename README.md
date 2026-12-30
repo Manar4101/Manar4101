@@ -1,13 +1,13 @@
 <img src="./manar-live.gif" width="100%" alt="Manar" />
 
-<h1 align="center">Hi, I'm Manar 🌷</h1>
+<h1 align="center">Hi, I'm Manar❣️</h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/manar-ahmed-6b1b7b240/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-40185F?style=for-the-badge" /></a>
   <a href="mailto:man577ar@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-F69BC9?style=for-the-badge&logo=gmail&logoColor=40185F" /></a>
 </p>
 
-## 🌙 About Me
+## 👩🏻‍💻 About Me!
 
 I'm a **Computer Engineering and Networks** student curious about how raw data becomes something people can use. I’m especially interested in the pipelines that bring data together and the AI systems that build on it.
 
